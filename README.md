@@ -17,10 +17,10 @@ I build AI agents, agentic workflows and agent memory, plus the backend and infr
 |---|---|---|
 | **[nimbus](https://github.com/NithishKannanM/nimbus)** | Telemetry-aware adaptive job scheduler | Deployed once on AWS EC2; all benchmark numbers from local runs; 641 tests passing |
 | **[engram](https://github.com/NithishKannanM/engram)** | Local-first hybrid graph + vector memory service for LLM agents | SQLite/FAISS or Postgres/pgvector · FastAPI · Ollama |
+| **[MMU](https://github.com/NithishKannanM/MMU-hybrid-retrieval-RAG)** | Hybrid-retrieval RAG on legal/compliance documents: BGE-M3 dense + BM25, fused with RRF | p50 latency 61.7 s → 41.2 s with 3 chunks instead of 8; recall 0.47 → 0.40 (same run) |
 | **[ex_mem](https://github.com/NithishKannanM/ex_mem)** | Long-term memory for LLMs with a tiered conflict resolver | 0.897 on 39 unseen hard cases, vs 0.846 LLM-always and 0.359 rule-only |
 | **[plateau-breaker](https://github.com/NithishKannanM/plateau-breaker)** | Semantic circuit breaker for autonomous AI agents | Detects when an agent has stopped making progress, even when its actions keep changing |
 | **[ring_zero](https://github.com/NithishKannanM/ring_zero)** | SASRec next-app predictor driving PSI-aware memory pre-warming on Linux cgroups | Research prototype · PyTorch |
-| **[zen_float](https://github.com/NithishKannanM/zen_float)** | Agentic engineering workflow for extending Zen Browser internals | Six role-specialised agents, ADRs, validation reports |
 
 ## Stack
 
